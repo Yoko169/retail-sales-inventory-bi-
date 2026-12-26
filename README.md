@@ -18,3 +18,10 @@ retail-sales-inventory-bi-/
 │   └── 02_queries_kpi.sql  # Vistas y CTEs para KPIs y alertas de stock
 ├── powerbi/                # Archivo .pbix y capturas del dashboard
 └── README.md
+## Vista Previa del Dashboard
+
+### Ventas y Rendimiento Comercial
+![Dashboard Ventas](powerbi/dashboard_ventas.png)
+
+### Inventario y Quiebres de Stock
+![Dashboard Inventario](powerbi/dashboard_inventario.png)
